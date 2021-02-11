@@ -5,3 +5,5 @@ The bot has three types of commands: `.handle` `.match` and `.round` and all the
 [Matches related commands](https://github.com/pseudocoder10/Lockout-Bot/wiki/Matches-related-commands)
 
 [Round related commands](https://github.com/pseudocoder10/Lockout-Bot/wiki/Round-related-commands)  
+
+[Owner only commands](https://github.com/pseudocoder10/Lockout-Bot/wiki/Owner-only-commands)

@@ -5,6 +5,6 @@ Using this bot you can customize the number of problems (upto 6)/number of parti
 Feel free to [invite](https://discord.com/oauth2/authorize?client_id=669978762120790045&permissions=0&scope=bot) the bot to your own server. You can suggest new features or report bugs in our [support server](https://discord.gg/xP2UPUn). 
 
 
-[Setup](#)
+[Setup](https://github.com/pseudocoder10/Lockout-Bot/wiki/Setup)
 
 [List of commands](https://github.com/pseudocoder10/Lockout-Bot/wiki/Commands)

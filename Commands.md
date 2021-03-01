@@ -1,4 +1,4 @@
-The bot has three types of commands: `.handle` `.match` and `.round` and all these commands have a list of sub-commands. There are few commands which are supposed to be Admin only and can only be accessed if a user has one of the following roles: `Admin` `Mod` `Lockout Manager` or has the `Manage Server` permission. 
+The bot has four types of commands: `.handle` `.match` `.round` and `.tournament` and all these commands have a list of sub-commands. There are few commands which are supposed to be Admin only and can only be accessed if a user has one of the following roles: `Admin` `Mod` `Lockout Manager` or has the `Manage Server` permission. 
 
 [Handle related commands](https://github.com/pseudocoder10/Lockout-Bot/wiki/Handles-related-commands)
 
